@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Thrifting Map - PA</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css"/>
+</head>
+<body>
+
+  <div id="map" style="width: 600px; height: 400px;"></div>
+
+  <script src="https://unpkg.com/leaflet@1.7.1/dist/leaflet.js"></script>
+
+  <script>
+
+    // NOTE: THIS WAS THE PROMPT FOR THIS MAP in Amazon Q Assistant
+// 'Create a leaflet map with three United States cities - please include everything I need to run the program'
+
+
+
+  var map = L.map('map').setView([37, -100], 4);
+
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  }).addTo(map);
+
+var familyFindsPA = L.marker([40.2892449, -76.9466803]).addTo(map)
+  .bindPopup('Family Finds of PA (Enola, PA)');
+
+var onceAgainKutztown = L.marker([40.5280526, -75.7640315]).addTo(map)
+  .bindPopup('Once Again Thrift Store (Kutztown, PA)');
+
+var blueMountainThrift = L.marker([40.3208241, -76.5667691]).addTo(map)
+  .bindPopup('Blue Mountain Thrift Store (Palmyra, PA)');
+
+var goodStuffDoylestown1 = L.marker([40.3290973, -75.1290503]).addTo(map)
+  .bindPopup('Good Stuff Thrift (Doylestown, PA)');
+
+var goodStuffHuntingdonValley = L.marker([40.17067, -75.0732953]).addTo(map)
+  .bindPopup('Good Stuff Thrift (Huntingdon Valley, PA)');
+
+var goodStuffDoylestown2 = L.marker([40.3312485, -75.0530619]).addTo(map)
+  .bindPopup('Good Stuff Thrift (York Rd, Doylestown, PA)');
+
+var countryGiftGap = L.marker([40.03411, -75.9969919]).addTo(map)
+  .bindPopup('Country Gift & Thrift Shoppe (Gap, PA)');
+
+var reUzitNewHolland = L.marker([40.0944844, -76.1134213]).addTo(map)
+  .bindPopup('Re-Uzit Shop of New Holland (New Holland, PA)');
+
+var secondComingStroudsburg = L.marker([40.9806341, -75.1910298]).addTo(map)
+  .bindPopup('Second Coming Thrift Store (Stroudsburg, PA)');
+
+var nearlyNewCresco = L.marker([41.1718711, -75.2711639]).addTo(map)
+  .bindPopup('Nearly New Shop (Cresco, PA)');
+
+var kunkletownThrift = L.marker([40.8480057, -75.4548352]).addTo(map)
+  .bindPopup('Kunkletown Thrift Store (Kunkletown, PA)');
+
+var upstairsThriftWaverly = L.marker([41.5259978, -75.7059879]).addTo(map)
+  .bindPopup('Upstairs Thrift – Waverly Community House (Waverly, PA)');
+
+var khlovansScranton = L.marker([41.4329121, -75.6478344]).addTo(map)
+  .bindPopup('Khlovan’s Thrift (Scranton, PA)');
+
+var thankfulThriftLansford = L.marker([40.8316364, -75.8854146]).addTo(map)
+  .bindPopup('Thankful Thrift Store (Lansford, PA)');
+
+var anotherMansTreasureAvis = L.marker([41.1829442, -77.3191136]).addTo(map)
+  .bindPopup("Another Man's Treasure (Avis, PA)");
+
+var uptownCheapskateChambersburg = L.marker([39.9344707, -77.6324976]).addTo(map)
+  .bindPopup('Uptown Cheapskate (Chambersburg, PA)');
+
+var uptownCheapskateWestYork = L.marker([39.9693156, -76.7724804]).addTo(map)
+  .bindPopup('Uptown Cheapskate (West York, PA)');
+
+var platosClosetAllentown = L.marker([40.641234999999995, -75.428626]).addTo(map)
+  .bindPopup('');
+
+var platosClosetHatfield = L.marker([40.290268108139195, -75.26719332883555]).addTo(map)
+  .bindPopup('');
+
+var platosClosetAllentown = L.marker([40.641235, -75.428626]).addTo(map)
+  .bindPopup("Plato's Closet (Allentown, PA)");
+
+var reinaIsabelaThrift = L.marker([40.609821, -75.4755266]).addTo(map)
+  .bindPopup("Reina Isabela Thrift Shop (Allentown, PA)");
+
+var twiceAsNiceAllentown = L.marker([40.5588092, -75.480529]).addTo(map)
+  .bindPopup("Twice as Nice (Allentown, PA)");
+
+var goodwillAllentown = L.marker([40.5868533, -75.5611747]).addTo(map)
+  .bindPopup("Goodwill Store & Donation Center (Allentown, PA)");
+
+var styleEncoreAllentown = L.marker([40.6405258, -75.4292252]).addTo(map)
+  .bindPopup("Style Encore (Allentown, PA)");
+
+var perfectFitResale = L.marker([40.6034228, -75.4705872]).addTo(map)
+  .bindPopup("The Perfect Fit Resale Boutique – YWCA (Allentown, PA)");
+
+var catasauquaCommunityThrift = L.marker([40.653599, -75.474081]).addTo(map)
+  .bindPopup("Catasauqua Community Thrift Store (Catasauqua, PA)");
+
+var habitatLVReStore = L.marker([40.6347075, -75.4807457]).addTo(map)
+  .bindPopup("Habitat for Humanity Lehigh Valley ReStore");
+
+var nineLivesCoopersburg = L.marker([40.5081589, -75.385718]).addTo(map)
+  .bindPopup("Nine Lives Thrift Store (Coopersburg, PA)");
+
+var phillyAidsThrift = L.marker([39.9406653, -75.1511667]).addTo(map)
+  .bindPopup("Philly AIDS Thrift (Philadelphia, PA)");
+
+var habitatPhilaRestore = L.marker([39.9396517, -75.1825643]).addTo(map)
+  .bindPopup("Habitat for Humanity Philadelphia ReStore");
+
+var bargainThriftCenter = L.marker([40.0320585, -75.1680585]).addTo(map)
+  .bindPopup("Bargain Thrift Center (Upper Darby, PA)");
+
+var secondMileCenter = L.marker([39.9546767, -75.211922]).addTo(map)
+  .bindPopup("The Second Mile Center (Philadelphia, PA)");
+
+var secondAveFranklinMills = L.marker([40.0905762, -74.9654336]).addTo(map)
+  .bindPopup("2nd Ave Thrift Store (Philadelphia, PA)");
+
+var goodwillOregonAve = L.marker([39.9122516, -75.1551921]).addTo(map)
+  .bindPopup("Goodwill Store & Donation Center (Oregon Ave, Philadelphia)");
+
+var phillyAidsThrift = L.marker([39.9406653, -75.1511667]).addTo(map)
+  .bindPopup("Philly AIDS Thrift (Philadelphia, PA)");
+
+var habitatPhilaRestore = L.marker([39.9396517, -75.1825643]).addTo(map)
+  .bindPopup("Habitat for Humanity Philadelphia ReStore");
+
+var bargainThriftCenter = L.marker([40.0320585, -75.1680585]).addTo(map)
+  .bindPopup("Bargain Thrift Center (Upper Darby, PA)");
+
+var secondMileCenter = L.marker([39.9546767, -75.211922]).addTo(map)
+  .bindPopup("The Second Mile Center (Philadelphia, PA)");
+
+var secondAveFranklinMills = L.marker([40.0905762, -74.9654336]).addTo(map)
+  .bindPopup("2nd Ave Thrift Store (Philadelphia, PA)");
+
+var goodwillOregonAve = L.marker([39.9122516, -75.1551921]).addTo(map)
+  .bindPopup("Goodwill Store & Donation Center (Oregon Ave, Philadelphia)");
+
+var secondBaseVintage = L.marker([40.6909911, -75.2119905]).addTo(map)
+  .bindPopup('2nd Base Vintage (Easton, PA)');
+
+var lovableHelpingHands = L.marker([40.6735102, -75.2256111]).addTo(map)
+  .bindPopup('Lovable Helping Hands Foundation Thrift Shop (Easton, PA)');
+
+var americanFamilyServices = L.marker([40.6767928, -75.2582882]).addTo(map)
+  .bindPopup('American Family Services Thrift Store (Easton, PA)');
+
+var yellowBalloonConsign = L.marker([40.6940165, -75.2091685]).addTo(map)
+  .bindPopup('Yellow Balloon Consignment (Easton, PA)');
+
+var salvageGoods = L.marker([40.6902078, -75.2089886]).addTo(map)
+  .bindPopup('Salvage Goods (Easton, PA)');
+
+var noseparation = L.marker([40.6914901, -75.2062806]).addTo(map)
+  .bindPopup('NO SEPARATION Clothing (Easton, PA)');
+
+var mindsEyeVintage = L.marker([40.6930343, -75.210082]).addTo(map)
+  .bindPopup('Minds Eye Vintage (Easton, PA)');
+
+var divineResale = L.marker([40.6888541, -75.2451614]).addTo(map)
+  .bindPopup('Divine Resale (Easton, PA - closed)');
+
+var niftyNThriftyBangor = L.marker([40.8657061, -75.2056131]).addTo(map)
+  .bindPopup('Nifty N\' Thrifty (Bangor, PA – north of Easton)');
+
+  </script>
+
+</body>
+</html>
